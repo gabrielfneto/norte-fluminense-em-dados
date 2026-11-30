@@ -1,0 +1,3046 @@
+/* ==========================================================
+   NORTE FLUMINENSE EM DADOS
+   Folha de estilos institucional
+   ========================================================== */
+
+/* 1. Identidade visual */
+
+:root {
+  --nfd-azul: #142D4E;
+  --nfd-verde: #087E8B;
+  --nfd-verde-claro: #54C6CE;
+  --nfd-grafite: #263445;
+  --nfd-branco: #FFFFFF;
+  --nfd-fundo: #F3F6F9;
+  --nfd-borda: #DCE3EB;
+}
+
+/* 2. Configuracoes gerais */
+
+body {
+  font-family: "Source Sans 3", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--nfd-grafite);
+  background-color: var(--nfd-branco);
+}
+
+/* 3. Titulos */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Inter 18pt", "Inter", Arial, sans-serif;
+  font-weight: 700;
+  color: var(--nfd-azul);
+}
+
+h1 {
+  font-size: 2.3rem;
+}
+
+h2 {
+  font-size: 1.65rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+/* 4. Links */
+
+a {
+  color: var(--nfd-verde);
+}
+
+a:hover {
+  color: var(--nfd-azul);
+}
+
+/* 5. Barra de navegacao */
+
+.navbar {
+  background-color: var(--nfd-azul);
+}
+
+.navbar-brand,
+.navbar .nav-link {
+  color: var(--nfd-branco);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--nfd-verde-claro);
+}
+
+/* 6. Botoes */
+
+.btn-primary {
+  background-color: var(--nfd-verde);
+  border-color: var(--nfd-verde);
+  color: var(--nfd-branco);
+}
+
+.btn-primary:hover {
+  background-color: var(--nfd-azul);
+  border-color: var(--nfd-azul);
+}
+
+/* 7. Tabelas */
+
+.table thead th {
+  background-color: var(--nfd-azul);
+  color: var(--nfd-branco);
+}
+
+.table {
+  border-color: var(--nfd-borda);
+}
+
+/* 8. Rodape */
+
+.nav-footer {
+  background-color: var(--nfd-azul);
+  color: var(--nfd-branco);
+}
+
+.nav-footer a {
+  color: var(--nfd-branco);
+}
+
+/* 9. Adaptacao para dispositivos moveis */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* 10. Dimensoes do cabecalho institucional */
+
+.navbar-logo {
+  max-height: 100px;
+  width: auto;
+}
+
+.navbar {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.navbar-brand {
+  margin-right: 30px;
+}
+
+@media (max-width: 768px) {
+  .navbar-logo {
+    max-height: 65px;
+  }
+}
+/* 11. Secao principal da pagina inicial */
+
+.nfd-apresentacao {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 40px;
+  background-color: var(--nfd-fundo);
+  padding: 48px;
+  border-radius: 12px;
+  margin-top: 32px;
+}
+
+.nfd-apresentacao-texto h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.nfd-apresentacao-texto p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.nfd-apresentacao-mapa {
+  text-align: center;
+}
+
+.nfd-apresentacao-mapa img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.nfd-fonte-mapa {
+  font-size: 0.85rem;
+  color: var(--nfd-grafite);
+  text-align: center;
+}
+
+/* Adaptacao da apresentacao para celulares */
+
+@media (max-width: 768px) {
+  .nfd-apresentacao {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .nfd-apresentacao-texto h1 {
+    font-size: 1.8rem;
+  }
+
+  .nfd-apresentacao-mapa img {
+    max-width: 280px;
+  }
+}
+
+/* Seção de abrangência territorial */
+
+.nfd-territorio {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.nfd-municipios {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.nfd-municipio {
+  background-color: #F1F5F8;
+  border-left: 4px solid #087E8B;
+  border-radius: 8px;
+  padding: 18px;
+  color: #142D4E;
+  font-weight: 600;
+}
+
+.nfd-municipio p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .nfd-municipios {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .nfd-municipios {
+    grid-template-columns: 1fr;
+  }
+}
+/* Seção de escalas de análise */
+
+.nfd-escalas {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.nfd-escalas-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.nfd-escala {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #F1F5F8;
+  border-radius: 8px;
+}
+
+.nfd-escala-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background-color: #142D4E;
+  color: #FFFFFF;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nfd-escala-numero p {
+  margin: 0;
+}
+
+.nfd-escala-texto {
+  flex: 1;
+  color: #263445;
+}
+
+.nfd-escala-texto strong {
+  color: #142D4E;
+  font-size: 19px;
+}
+
+.nfd-escala-texto p {
+  margin: 0;
+}
+
+.nfd-escala-texto p + p {
+  margin-top: 6px;
+}
+/* Seção de conteúdos da plataforma */
+
+.nfd-conteudos {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.nfd-conteudos-lista {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.nfd-conteudo {
+  background-color: #F1F5F8;
+  border-top: 4px solid #087E8B;
+  border-radius: 10px;
+  padding: 28px;
+  color: #263445;
+}
+
+.nfd-conteudo p:first-of-type {
+  color: #142D4E;
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 16px;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.nfd-conteudo p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+/* Ícones dos cartões */
+
+.nfd-conteudo::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 48px;
+  background-color: #142D4E;
+  border-radius: 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 26px;
+}
+
+.nfd-conteudo:nth-child(1)::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 7v14M12 7C9 4 5 4 2 5v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2Z'/%3E%3C/svg%3E");
+}
+
+.nfd-conteudo:nth-child(2)::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M3 3v18h18M7 16v-4M12 16V8M17 16V4'/%3E%3C/svg%3E");
+}
+
+.nfd-conteudo:nth-child(3)::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1.8'%3E%3Cellipse cx='12' cy='5' rx='9' ry='3'/%3E%3Cpath d='M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0'/%3E%3C/svg%3E");
+}
+
+/* Adaptação para telas menores */
+
+@media (max-width: 768px) {
+  .nfd-conteudos-lista {
+    grid-template-columns: 1fr;
+  }
+}
+/* Correção do posicionamento dos ícones */
+
+.nfd-conteudo::before {
+  position: static;
+  float: none;
+  width: 48px;
+  height: 48px;
+  min-height: 48px;
+  max-height: 48px;
+  margin: 0;
+  padding: 0;
+  transform: none;
+}
+/* Seção de compromisso com a informação */
+
+.nfd-compromisso {
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
+.nfd-compromisso-lista {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.nfd-principio {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE3EB;
+  border-left: 4px solid #087E8B;
+  border-radius: 10px;
+  padding: 24px;
+  color: #263445;
+}
+
+.nfd-principio p:first-of-type {
+  color: #142D4E;
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.nfd-principio p:last-of-type {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+/* Adaptação para dispositivos móveis */
+
+@media (max-width: 768px) {
+  .nfd-compromisso-lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==================================================
+   PÁGINA SOBRE
+   ================================================== */
+
+/* Destaque da missão */
+
+.nfd-missao {
+  background-color: #EAF3F5;
+  border-left: 4px solid var(--nfd-verde);
+  border-radius: 8px;
+  padding: 28px;
+  margin: 24px 0;
+}
+
+.nfd-missao p:last-child {
+  margin-bottom: 0;
+}
+
+/* Diagrama de organização dos conteúdos */
+
+.nfd-hierarquia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: 600px;
+  margin: 32px auto;
+}
+
+.nfd-nivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 22px 16px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.nfd-nivel strong {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.nfd-nivel span {
+  font-size: 0.95rem;
+}
+
+.nfd-nivel-1 {
+  width: 100%;
+  background-color: var(--nfd-azul);
+  color: #FFFFFF;
+}
+
+.nfd-nivel-2 {
+  width: 85%;
+  background-color: var(--nfd-verde);
+  color: #FFFFFF;
+}
+
+.nfd-nivel-3 {
+  width: 70%;
+  background-color: #EAF3F5;
+  color: var(--nfd-azul);
+  border: 1px solid var(--nfd-borda);
+}
+
+.nfd-seta {
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--nfd-verde);
+}
+
+/* Ficha do responsável técnico */
+
+.nfd-responsavel {
+  background-color: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-left: 4px solid var(--nfd-verde);
+  border-radius: 8px;
+  padding: 28px;
+  margin: 28px 0;
+}
+
+.nfd-responsavel p {
+  margin-bottom: 6px;
+}
+
+.nfd-responsavel p:first-child {
+  color: var(--nfd-verde);
+  font-size: 0.95rem;
+}
+
+.nfd-responsavel p:nth-child(2) {
+  color: var(--nfd-azul);
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.nfd-responsavel p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsividade da página Sobre */
+
+@media (max-width: 768px) {
+
+  .nfd-missao,
+  .nfd-responsavel {
+    padding: 20px;
+  }
+
+  .nfd-hierarquia {
+    margin: 24px auto;
+  }
+
+  .nfd-nivel {
+    padding: 18px 12px;
+  }
+
+  .nfd-nivel-1,
+  .nfd-nivel-2,
+  .nfd-nivel-3 {
+    width: 100%;
+  }
+
+  .nfd-nivel strong {
+    font-size: 1.05rem;
+  }
+
+  .nfd-nivel span {
+    font-size: 0.9rem;
+  }
+}
+/* =========================================================
+   PAGINA METODOLOGIA
+   ========================================================= */
+
+/* Fluxogramas metodologicos */
+
+.nfd-fluxo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  max-width: 560px;
+  margin: 32px auto;
+}
+
+.nfd-fluxo-etapa {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 16px 20px;
+  background: #EAF3F5;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 8px;
+  color: var(--nfd-azul);
+  font-weight: 600;
+  box-sizing: border-box;
+}
+
+.nfd-fluxo-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  background: var(--nfd-branco);
+  color: var(--nfd-azul);
+  border-radius: 6px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.nfd-fluxo-seta {
+  color: var(--nfd-verde);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.nfd-fluxo-analise {
+  background: var(--nfd-verde);
+  border-color: var(--nfd-verde);
+  color: var(--nfd-branco);
+}
+
+.nfd-fluxo-publicacao {
+  background: var(--nfd-azul);
+  border-color: var(--nfd-azul);
+  color: var(--nfd-branco);
+}
+
+
+/* Protocolo de controle de qualidade */
+
+.nfd-protocolo {
+  margin: 28px 0;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--nfd-branco);
+}
+
+.nfd-protocolo-cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px 24px;
+  background: var(--nfd-azul);
+  color: var(--nfd-branco);
+}
+
+.nfd-protocolo-cabecalho strong {
+  font-size: 1.1rem;
+}
+
+.nfd-protocolo-cabecalho span {
+  font-size: 0.9rem;
+}
+
+.nfd-protocolo-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--nfd-borda);
+}
+
+.nfd-protocolo-item:last-child {
+  border-bottom: none;
+}
+
+.nfd-protocolo-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  background: #EAF3F5;
+  color: var(--nfd-azul);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.nfd-protocolo-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.nfd-protocolo-texto strong {
+  color: var(--nfd-azul);
+}
+
+.nfd-protocolo-texto p {
+  margin: 4px 0 0;
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.nfd-protocolo-marcador {
+  display: block;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 8px;
+  border: 2px solid #8493A5;
+  border-radius: 4px;
+}
+
+
+/* Sistema de versionamento */
+
+.nfd-versionamento {
+  margin: 28px 0;
+  padding: 28px;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  background: var(--nfd-branco);
+}
+
+.nfd-versao-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 24px;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.nfd-versao-principal {
+  color: var(--nfd-azul);
+}
+
+.nfd-versao-secundaria {
+  color: var(--nfd-verde);
+}
+
+.nfd-versao-corretiva {
+  color: var(--nfd-grafite);
+}
+
+.nfd-versao-ponto {
+  color: #8493A5;
+}
+
+.nfd-versao-legenda {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.nfd-versao-nivel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-top: 12px;
+  text-align: center;
+  border-top: 4px solid;
+}
+
+.nfd-versao-nivel strong {
+  color: var(--nfd-azul);
+}
+
+.nfd-versao-nivel span {
+  font-size: 0.9rem;
+  color: var(--nfd-grafite);
+  line-height: 1.4;
+}
+
+.nfd-versao-nivel-principal {
+  border-color: var(--nfd-azul);
+}
+
+.nfd-versao-nivel-secundaria {
+  border-color: var(--nfd-verde);
+}
+
+.nfd-versao-nivel-corretiva {
+  border-color: #8493A5;
+}
+
+
+/* Responsividade da pagina Metodologia */
+
+@media (max-width: 768px) {
+
+  .nfd-fluxo {
+    margin: 24px auto;
+  }
+
+  .nfd-fluxo-etapa {
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .nfd-fluxo-numero {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nfd-protocolo-cabecalho {
+    padding: 16px;
+  }
+
+  .nfd-protocolo-item {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .nfd-protocolo-numero {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nfd-protocolo-marcador {
+    width: 15px;
+    height: 15px;
+  }
+
+  .nfd-versionamento {
+    padding: 20px;
+  }
+
+  .nfd-versao-numero {
+    font-size: 2.8rem;
+  }
+
+  .nfd-versao-legenda {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+}
+/* ==========================================================
+   PAGINA BLOCOS TEMATICOS
+   ========================================================== */
+
+/* Catalogo sem publicacoes */
+
+.nfd-catalogo-vazio {
+  background: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 12px;
+  padding: 48px 32px;
+  margin: 24px 0 36px;
+  text-align: center;
+}
+
+.nfd-catalogo-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 20px;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 50%;
+}
+
+.nfd-catalogo-vazio h3 {
+  color: var(--nfd-azul);
+  font-size: 1.4rem;
+  margin: 0 0 16px;
+}
+
+.nfd-catalogo-vazio p {
+  max-width: 650px;
+  margin: 0 auto 16px;
+  color: var(--nfd-grafite);
+}
+
+.nfd-catalogo-vazio .nfd-catalogo-status {
+  font-size: 0.9rem;
+  color: #64748B;
+  margin-bottom: 0;
+}
+
+
+/* Grade de blocos tematicos */
+
+.nfd-blocos-grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 28px 0 40px;
+}
+
+
+/* Cartoes dos blocos tematicos */
+
+.nfd-bloco-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 0;
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              border-color 0.2s ease;
+}
+
+.nfd-bloco-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--nfd-verde);
+  box-shadow: 0 6px 18px rgba(20, 45, 78, 0.08);
+}
+
+.nfd-bloco-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.nfd-bloco-card h3 {
+  color: var(--nfd-azul);
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+
+.nfd-bloco-descricao {
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 20px;
+}
+
+
+/* Contadores de series e boletins */
+
+.nfd-bloco-contadores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  border-top: 1px solid var(--nfd-borda);
+  padding-top: 18px;
+  margin-bottom: 20px;
+}
+
+.nfd-bloco-contador {
+  display: flex;
+  flex-direction: column;
+}
+
+.nfd-bloco-contador strong {
+  color: var(--nfd-azul);
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.nfd-bloco-contador span {
+  color: var(--nfd-grafite);
+  font-size: 0.85rem;
+}
+
+
+/* Link de acesso ao bloco */
+
+.nfd-bloco-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--nfd-verde);
+  color: var(--nfd-branco);
+  border-radius: 6px;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.nfd-bloco-link:hover {
+  background: var(--nfd-azul);
+  color: var(--nfd-branco);
+  text-decoration: none;
+}
+
+.nfd-bloco-link:focus-visible {
+  outline: 3px solid var(--nfd-azul);
+  outline-offset: 4px;
+}
+
+
+/* Responsividade - tablets */
+
+@media (max-width: 1024px) {
+  .nfd-blocos-grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+
+/* Responsividade - celulares */
+
+@media (max-width: 768px) {
+  .nfd-blocos-grade {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .nfd-bloco-card {
+    padding: 20px;
+  }
+
+  .nfd-catalogo-vazio {
+    padding: 32px 20px;
+  }
+
+  .nfd-catalogo-vazio h3 {
+    font-size: 1.25rem;
+  }
+
+  .nfd-catalogo-icone {
+    width: 64px;
+    height: 64px;
+  }
+}
+
+
+/* Acessibilidade - reducao de movimento */
+
+@media (prefers-reduced-motion: reduce) {
+  .nfd-bloco-card,
+  .nfd-bloco-link {
+    transition: none;
+  }
+
+  .nfd-bloco-card:hover {
+    transform: none;
+  }
+}
+
+
+/* ==========================================================
+   PÁGINA INDICADORES
+   ========================================================== */
+
+
+/* 1. Possibilidades de consulta
+   ---------------------------------------------------------- */
+
+.nfd-consultas-grade {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 28px 0 32px;
+}
+
+.nfd-consulta-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 0;
+}
+
+.nfd-consulta-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 10px;
+}
+
+.nfd-consulta-icone svg {
+  width: 28px;
+  height: 28px;
+}
+
+.nfd-consulta-card h3 {
+  color: var(--nfd-azul);
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+}
+
+.nfd-consulta-card p {
+  color: var(--nfd-grafite);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+
+/* 2. Abrangência territorial
+   ---------------------------------------------------------- */
+
+.nfd-indicadores-escalas {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 24px 0 28px;
+}
+
+.nfd-indicadores-escala {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.nfd-escala-numero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.nfd-indicadores-escala h3 {
+  color: var(--nfd-azul);
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+}
+
+.nfd-indicadores-escala p {
+  color: var(--nfd-grafite);
+  margin: 0;
+  line-height: 1.6;
+}
+
+
+/* 3. Tabela de informações metodológicas
+   ---------------------------------------------------------- */
+
+.nfd-indicadores-tabela {
+  width: 100%;
+  margin: 24px 0 28px;
+  overflow-x: auto;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+}
+
+.nfd-indicadores-tabela table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.96rem;
+}
+
+.nfd-indicadores-tabela thead th {
+  background: var(--nfd-azul);
+  color: var(--nfd-branco);
+  font-weight: 600;
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: none;
+}
+
+.nfd-indicadores-tabela tbody td {
+  padding: 12px 16px;
+  color: var(--nfd-grafite);
+  border-bottom: 1px solid var(--nfd-borda);
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.nfd-indicadores-tabela tbody td:first-child {
+  width: 32%;
+  font-weight: 600;
+  color: var(--nfd-azul);
+}
+
+.nfd-indicadores-tabela tbody tr:nth-child(odd) td {
+  background: var(--nfd-fundo);
+}
+
+.nfd-indicadores-tabela tbody tr:nth-child(even) td {
+  background: var(--nfd-branco);
+}
+
+.nfd-indicadores-tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+
+/* 4. Orientações para interpretação
+   ---------------------------------------------------------- */
+
+.nfd-indicadores-orientacoes {
+  background: #EAF3F5;
+  border-left: 4px solid var(--nfd-verde);
+  border-radius: 8px;
+  padding: 28px;
+  margin: 24px 0 32px;
+}
+
+.nfd-indicadores-orientacoes p {
+  color: var(--nfd-grafite);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.nfd-indicadores-orientacoes p:first-child {
+  color: var(--nfd-azul);
+  font-size: 1.1rem;
+}
+
+.nfd-indicadores-orientacoes p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* 5. Conteúdos relacionados
+   ---------------------------------------------------------- */
+
+.nfd-indicadores-relacionados {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 24px 0 40px;
+}
+
+.nfd-relacionado-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 12px;
+  padding: 24px;
+  color: var(--nfd-grafite);
+  text-decoration: none;
+  min-width: 0;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+a.nfd-relacionado-card:hover {
+  border-color: var(--nfd-verde);
+  box-shadow: 0 4px 14px rgba(20, 45, 78, 0.08);
+  transform: translateY(-2px);
+  text-decoration: none;
+  color: var(--nfd-grafite);
+}
+
+a.nfd-relacionado-card:focus-visible {
+  outline: 3px solid var(--nfd-verde);
+  outline-offset: 3px;
+}
+
+.nfd-relacionado-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 10px;
+}
+
+.nfd-relacionado-icone svg {
+  width: 28px;
+  height: 28px;
+}
+
+.nfd-relacionado-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.nfd-relacionado-texto h3 {
+  color: var(--nfd-azul);
+  font-size: 1.15rem;
+  margin: 0 0 6px;
+}
+
+.nfd-relacionado-texto p {
+  color: var(--nfd-grafite);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.nfd-relacionado-seta {
+  flex-shrink: 0;
+  color: var(--nfd-verde);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.nfd-relacionado-inativo {
+  background: var(--nfd-fundo);
+}
+
+.nfd-relacionado-status {
+  display: inline-block;
+  color: #64748B;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+
+/* 6. Responsividade — tablets
+   ---------------------------------------------------------- */
+
+@media (max-width: 1024px) {
+
+  .nfd-consultas-grade {
+    gap: 20px;
+  }
+
+  .nfd-consulta-card {
+    padding: 20px;
+  }
+
+}
+
+
+/* 7. Responsividade — celulares
+   ---------------------------------------------------------- */
+
+@media (max-width: 768px) {
+
+  .nfd-consultas-grade {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin: 20px 0 24px;
+  }
+
+  .nfd-consulta-card {
+    padding: 20px;
+  }
+
+  .nfd-consulta-icone {
+    width: 46px;
+    height: 46px;
+  }
+
+  .nfd-consulta-icone svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .nfd-indicadores-escala {
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .nfd-escala-numero {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .nfd-indicadores-tabela table {
+    font-size: 0.88rem;
+  }
+
+  .nfd-indicadores-tabela thead th,
+  .nfd-indicadores-tabela tbody td {
+    padding: 10px;
+  }
+
+  .nfd-indicadores-tabela tbody td:first-child {
+    width: 38%;
+  }
+
+  .nfd-indicadores-orientacoes {
+    padding: 20px;
+  }
+
+  .nfd-relacionado-card {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .nfd-relacionado-icone {
+    flex-basis: 42px;
+    width: 42px;
+    height: 42px;
+  }
+
+  .nfd-relacionado-icone svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .nfd-relacionado-texto h3 {
+    font-size: 1.05rem;
+  }
+
+  .nfd-relacionado-texto p {
+    font-size: 0.92rem;
+  }
+
+  .nfd-relacionado-seta {
+    font-size: 1.2rem;
+  }
+
+}
+
+
+/* 8. Acessibilidade — movimento reduzido
+   ---------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .nfd-relacionado-card {
+    transition: none;
+  }
+
+  a.nfd-relacionado-card:hover {
+    transform: none;
+  }
+
+}
+
+
+/* ==========================================================
+   PÁGINA DADOS E DOWNLOADS
+   ========================================================== */
+
+/* Avisos de materiais ainda não disponibilizados */
+
+.nfd-download-vazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 12px;
+  padding: 32px 24px;
+  margin: 24px 0 36px;
+}
+
+.nfd-download-vazio-icone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 16px;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.nfd-download-vazio-icone svg {
+  width: 30px;
+  height: 30px;
+}
+
+.nfd-download-vazio h3 {
+  color: var(--nfd-azul);
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+
+.nfd-download-vazio p {
+  color: #64748B;
+  font-size: 0.95rem;
+  margin: 0;
+  max-width: 650px;
+}
+
+
+/* Lista de formatos de arquivos */
+
+.nfd-formatos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 28px 0 36px;
+}
+
+
+/* Cartões de formatos */
+
+.nfd-formato-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  padding: 20px 24px;
+  min-width: 0;
+}
+
+
+/* Identificação da extensão */
+
+.nfd-formato-extensao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  min-height: 52px;
+  padding: 8px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  background: #EAF3F5;
+  color: var(--nfd-verde);
+  border-radius: 8px;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+
+/* Conteúdo textual dos formatos */
+
+.nfd-formato-texto {
+  flex: 1;
+  min-width: 0;
+}
+
+.nfd-formato-texto h3 {
+  color: var(--nfd-azul);
+  font-size: 1.1rem;
+  margin: 0 0 6px;
+}
+
+.nfd-formato-texto p {
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+
+/* Responsividade — tablets */
+
+@media (max-width: 1024px) {
+
+  .nfd-formato-card {
+    padding: 18px 20px;
+    gap: 16px;
+  }
+
+}
+
+
+/* Responsividade — celulares */
+
+@media (max-width: 768px) {
+
+  .nfd-download-vazio {
+    padding: 24px 16px;
+    margin: 20px 0 28px;
+  }
+
+  .nfd-download-vazio-icone {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 14px;
+  }
+
+  .nfd-download-vazio-icone svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .nfd-download-vazio h3 {
+    font-size: 1.1rem;
+  }
+
+  .nfd-download-vazio p {
+    font-size: 0.9rem;
+  }
+
+  .nfd-formatos-lista {
+    gap: 12px;
+    margin: 24px 0 28px;
+  }
+
+  .nfd-formato-card {
+    align-items: flex-start;
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .nfd-formato-extensao {
+    width: 68px;
+    min-height: 44px;
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+
+  .nfd-formato-texto h3 {
+    font-size: 1rem;
+  }
+
+  .nfd-formato-texto p {
+    font-size: 0.9rem;
+  }
+
+}
+
+/* ==========================================================
+   FIM — PÁGINA DADOS E DOWNLOADS
+   ========================================================== */
+
+/* ==========================================================
+   MODELO PADRÃO — BOLETINS ESTATÍSTICOS
+   ========================================================== */
+
+/* ----------------------------------------------------------
+   1. Cabeçalho e identificação da publicação
+   ---------------------------------------------------------- */
+
+.nfd-boletim-cabecalho {
+  margin: 0 0 36px;
+  padding: 0 0 28px;
+  border-bottom: 1px solid var(--nfd-borda);
+}
+
+.nfd-boletim-classificacao {
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--nfd-verde);
+  margin-bottom: 16px;
+}
+
+.nfd-boletim-classificacao p {
+  margin: 0;
+}
+
+.nfd-boletim-numero {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #64748B;
+  margin-bottom: 12px;
+}
+
+.nfd-boletim-numero p {
+  margin: 0;
+}
+
+.nfd-boletim-titulo {
+  font-family: "Inter", sans-serif;
+  font-size: 2.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--nfd-azul);
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-boletim-titulo p {
+  margin: 0;
+}
+
+.nfd-boletim-subtitulo {
+  font-family: "Source Sans 3", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #64748B;
+  margin-bottom: 28px;
+}
+
+.nfd-boletim-subtitulo p {
+  margin: 0;
+}
+
+.nfd-boletim-metadados {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  background: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.nfd-boletim-metadado {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.nfd-boletim-metadado p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--nfd-grafite);
+  margin: 0 0 6px;
+}
+
+.nfd-boletim-metadado p:last-child {
+  margin-bottom: 0;
+}
+
+.nfd-boletim-metadado strong {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--nfd-azul);
+}
+
+.nfd-boletim-palavras-chave {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--nfd-grafite);
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-boletim-palavras-chave p {
+  margin: 0;
+}
+
+.nfd-boletim-palavras-chave strong {
+  color: var(--nfd-azul);
+}
+/* ----------------------------------------------------------
+   2. Resumo e elementos científicos reutilizáveis
+   ---------------------------------------------------------- */
+
+.nfd-boletim-resumo {
+  background: #EAF3F5;
+  border-left: 4px solid var(--nfd-verde);
+  border-radius: 8px;
+  padding: 28px;
+  margin: 28px 0 36px;
+}
+
+.nfd-boletim-resumo h2 {
+  font-size: 1.4rem;
+  color: var(--nfd-azul);
+  margin: 0 0 16px;
+  padding: 0;
+  border-bottom: none;
+}
+
+.nfd-boletim-resumo p {
+  line-height: 1.7;
+  color: var(--nfd-grafite);
+  margin-bottom: 12px;
+}
+
+.nfd-boletim-resumo p:last-child {
+  margin-bottom: 0;
+}
+
+.nfd-boletim-nota {
+  background: #EAF3F5;
+  border-left: 4px solid var(--nfd-verde);
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.nfd-boletim-limitacao {
+  background: #FFF8EB;
+  border-left: 4px solid #B7791F;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.nfd-boletim-destaque {
+  background: var(--nfd-fundo);
+  border-left: 4px solid var(--nfd-azul);
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px 0;
+}
+
+.nfd-boletim-nota strong,
+.nfd-boletim-destaque strong {
+  color: var(--nfd-azul);
+}
+
+.nfd-boletim-limitacao strong {
+  color: #795315;
+}
+
+.nfd-boletim-nota p:last-child,
+.nfd-boletim-limitacao p:last-child,
+.nfd-boletim-destaque p:last-child {
+  margin-bottom: 0;
+}
+
+.nfd-boletim-indicador {
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 12px;
+  padding: 28px;
+  margin: 24px 0;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.nfd-boletim-indicador-nome {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--nfd-azul);
+  margin-bottom: 12px;
+}
+
+.nfd-boletim-indicador-valor {
+  font-family: "Inter", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  color: var(--nfd-verde);
+  margin-bottom: 12px;
+}
+
+.nfd-boletim-indicador-contexto {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #64748B;
+}
+
+.nfd-boletim-indicador p {
+  margin: 0;
+}
+
+.nfd-boletim-fonte {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #64748B;
+  margin: 8px 0;
+}
+
+.nfd-boletim-nota-explicativa {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #64748B;
+  margin: 8px 0 24px;
+}
+
+.nfd-boletim-fonte p,
+.nfd-boletim-nota-explicativa p {
+  margin: 0;
+}
+
+.nfd-boletim-fonte strong,
+.nfd-boletim-nota-explicativa strong {
+  color: var(--nfd-grafite);
+}
+/* ----------------------------------------------------------
+   3. Materiais complementares, citação e versionamento
+   ---------------------------------------------------------- */
+
+.nfd-boletim-materiais {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0 32px;
+}
+
+.nfd-boletim-material {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  padding: 24px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-boletim-material p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--nfd-grafite);
+  margin-bottom: 12px;
+}
+
+.nfd-boletim-material p:last-child {
+  margin-bottom: 0;
+}
+
+.nfd-boletim-material strong {
+  font-family: "Inter", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--nfd-azul);
+}
+
+.nfd-boletim-material a {
+  color: var(--nfd-verde);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nfd-boletim-material a:hover {
+  color: var(--nfd-azul);
+}
+
+.nfd-boletim-citacao {
+  background: var(--nfd-fundo);
+  border-left: 4px solid var(--nfd-verde);
+  border-radius: 8px;
+  padding: 24px;
+  margin: 24px 0 32px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-boletim-citacao p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--nfd-grafite);
+  margin-bottom: 12px;
+}
+
+.nfd-boletim-citacao p:last-child {
+  margin-bottom: 0;
+}
+
+.nfd-boletim-versoes {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  margin: 24px 0 32px;
+}
+
+.nfd-boletim-versoes table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.nfd-boletim-versoes thead th {
+  background: var(--nfd-azul);
+  color: var(--nfd-branco);
+  font-weight: 600;
+  padding: 14px 16px;
+  text-align: left;
+}
+
+.nfd-boletim-versoes tbody td {
+  padding: 12px 16px;
+  color: var(--nfd-grafite);
+  border-bottom: 1px solid var(--nfd-borda);
+  vertical-align: top;
+}
+
+.nfd-boletim-versoes tbody tr:nth-child(even) {
+  background: var(--nfd-fundo);
+}
+
+.nfd-boletim-versoes tbody td:first-child {
+  font-weight: 600;
+  color: var(--nfd-azul);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.nfd-boletim-versoes tbody tr:last-child td {
+  border-bottom: none;
+}
+/* ----------------------------------------------------------
+   4. Responsividade e acessibilidade
+   ---------------------------------------------------------- */
+
+.nfd-boletim-cabecalho a:focus-visible,
+.nfd-boletim-material a:focus-visible,
+.nfd-boletim-citacao a:focus-visible {
+  outline: 3px solid var(--nfd-verde);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Telas intermediárias */
+
+@media (max-width: 1024px) {
+
+  .nfd-boletim-metadados {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .nfd-boletim-titulo {
+    font-size: 2rem;
+  }
+
+  .nfd-boletim-materiais {
+    gap: 16px;
+  }
+
+  .nfd-boletim-material {
+    padding: 20px;
+  }
+
+}
+
+/* Dispositivos móveis */
+
+@media (max-width: 768px) {
+
+  .nfd-boletim-cabecalho {
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+  }
+
+  .nfd-boletim-classificacao {
+    font-size: 0.8rem;
+    margin-bottom: 12px;
+  }
+
+  .nfd-boletim-numero {
+    font-size: 0.75rem;
+  }
+
+  .nfd-boletim-titulo {
+    font-size: 1.8rem;
+    line-height: 1.3;
+  }
+
+  .nfd-boletim-subtitulo {
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+  }
+
+  .nfd-boletim-metadados {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 18px;
+    margin: 20px 0;
+  }
+
+  .nfd-boletim-palavras-chave {
+    font-size: 0.9rem;
+  }
+
+  .nfd-boletim-resumo {
+    padding: 20px;
+    margin: 24px 0 28px;
+  }
+
+  .nfd-boletim-resumo h2 {
+    font-size: 1.25rem;
+  }
+
+  .nfd-boletim-nota,
+  .nfd-boletim-limitacao,
+  .nfd-boletim-destaque {
+    padding: 18px;
+    margin: 20px 0;
+  }
+
+  .nfd-boletim-indicador {
+    padding: 20px;
+  }
+
+  .nfd-boletim-indicador-valor {
+    font-size: 2rem;
+  }
+
+  .nfd-boletim-indicador-nome {
+    font-size: 0.95rem;
+  }
+
+  .nfd-boletim-indicador-contexto {
+    font-size: 0.85rem;
+  }
+
+  .nfd-boletim-materiais {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin: 20px 0 28px;
+  }
+
+  .nfd-boletim-material {
+    padding: 18px;
+  }
+
+  .nfd-boletim-material strong {
+    font-size: 1rem;
+  }
+
+  .nfd-boletim-citacao {
+    padding: 18px;
+  }
+
+  .nfd-boletim-versoes table {
+    font-size: 0.85rem;
+  }
+
+  .nfd-boletim-versoes thead th,
+  .nfd-boletim-versoes tbody td {
+    padding: 10px 12px;
+  }
+
+}
+
+/* ==========================================================
+   FIM — MODELO PADRÃO DE BOLETINS ESTATÍSTICOS
+   ========================================================== */
+/* Correções validadas na renderização experimental */
+
+body:has(.nfd-boletim-cabecalho) #title-block-header {
+  display: none;
+}
+
+.nfd-boletim-titulo .nfd-boletim-h1 {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+/* ==========================================================
+   INTEGRACAO AUTOMATICA - PAGINA INICIAL
+   ========================================================== */
+
+/* Secoes dinamicas da pagina inicial */
+
+.nfd-numeros,
+.nfd-publicacoes-recentes {
+  margin: 40px 0;
+  padding: 0;
+}
+
+.nfd-numeros h2,
+.nfd-publicacoes-recentes h2 {
+  color: var(--nfd-azul);
+  margin-bottom: 14px;
+}
+
+/* Contadores gerais */
+
+.nfd-contadores-gerais {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.nfd-contador {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 145px;
+  padding: 24px 16px;
+  background: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.nfd-contador-valor {
+  font-family: "Inter", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  color: var(--nfd-verde);
+  overflow-wrap: anywhere;
+}
+
+.nfd-contador-rotulo {
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--nfd-azul);
+}
+
+/* Estado sem publicacoes */
+
+.nfd-publicacoes-vazias {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 36px 24px;
+  background: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.nfd-publicacoes-vazias-icone {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.nfd-publicacoes-vazias-icone[data-icone="file-text"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M8 13h8M8 17h8'/%3E%3C/svg%3E");
+}
+
+.nfd-publicacoes-vazias h3 {
+  font-size: 1.2rem;
+  color: var(--nfd-azul);
+  margin: 0 0 10px;
+}
+
+.nfd-publicacoes-vazias p {
+  max-width: 650px;
+  margin: 0;
+  color: var(--nfd-grafite);
+}
+
+/* Grade de boletins recentes */
+
+.nfd-publicacoes-recentes .nfd-grade-boletins {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-top: 3px solid var(--nfd-verde);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim-bloco {
+  color: var(--nfd-verde);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim-serie {
+  color: var(--nfd-grafite);
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim-titulo {
+  color: var(--nfd-azul);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim-subtitulo {
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim-resumo {
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.nfd-publicacoes-recentes .nfd-cartao-boletim-metadados {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--nfd-borda);
+  color: var(--nfd-grafite);
+  font-size: 0.85rem;
+}
+
+/* Responsividade */
+
+@media (max-width: 1024px) {
+
+  .nfd-contadores-gerais {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nfd-publicacoes-recentes .nfd-grade-boletins {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .nfd-numeros,
+  .nfd-publicacoes-recentes {
+    margin: 30px 0;
+  }
+
+  .nfd-publicacoes-recentes .nfd-grade-boletins {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .nfd-publicacoes-vazias {
+    padding: 28px 18px;
+  }
+
+  .nfd-contador-valor {
+    font-size: 2rem;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .nfd-contadores-gerais {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .nfd-contador {
+    min-height: 115px;
+    padding: 18px;
+  }
+
+}
+
+/* FIM - INTEGRACAO DA PAGINA INICIAL */
+
+/* ==========================================================
+   INTEGRACAO AUTOMATICA - BLOCOS TEMATICOS
+   ========================================================== */
+
+/* Grades dos componentes */
+
+.nfd-grade-blocos,
+.nfd-grade-series,
+.nfd-detalhamento-catalogo .nfd-grade-boletins {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+/* Cartoes dos blocos e series */
+
+.nfd-cartao-bloco,
+.nfd-cartao-serie {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  background: var(--nfd-branco);
+  overflow-wrap: anywhere;
+}
+
+.nfd-cartao-serie {
+  background: var(--nfd-fundo);
+}
+
+.nfd-cartao-bloco-titulo,
+.nfd-cartao-serie-titulo {
+  color: var(--nfd-azul);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.nfd-cartao-bloco-descricao,
+.nfd-cartao-serie-descricao {
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.nfd-cartao-bloco-contadores,
+.nfd-cartao-serie-contadores {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--nfd-borda);
+  color: var(--nfd-verde);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Icones dos componentes */
+
+.nfd-cartao-bloco-icone,
+.nfd-cartao-serie-icone {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+/* Detalhamento hierarquico */
+
+.nfd-detalhamento-catalogo {
+  margin: 40px 0;
+}
+
+.nfd-detalhamento-bloco {
+  margin: 36px 0;
+  padding: 28px;
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  background: var(--nfd-branco);
+  scroll-margin-top: 120px;
+}
+
+.nfd-detalhamento-bloco > h3 {
+  color: var(--nfd-azul);
+  font-size: 1.4rem;
+  margin: 0 0 20px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--nfd-verde);
+}
+
+.nfd-detalhamento-serie {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--nfd-borda);
+  scroll-margin-top: 120px;
+}
+
+.nfd-detalhamento-serie > h4 {
+  color: var(--nfd-azul);
+  font-size: 1.2rem;
+  margin: 0 0 16px;
+}
+
+/* Cartoes dos boletins */
+
+.nfd-detalhamento-catalogo .nfd-cartao-boletim {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 20px;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-top: 3px solid var(--nfd-verde);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-detalhamento-catalogo .nfd-cartao-boletim-bloco {
+  color: var(--nfd-verde);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.nfd-detalhamento-catalogo .nfd-cartao-boletim-serie {
+  color: var(--nfd-grafite);
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.nfd-detalhamento-catalogo .nfd-cartao-boletim-titulo {
+  color: var(--nfd-azul);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.nfd-detalhamento-catalogo .nfd-cartao-boletim-subtitulo,
+.nfd-detalhamento-catalogo .nfd-cartao-boletim-resumo {
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.nfd-detalhamento-catalogo .nfd-cartao-boletim-metadados {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--nfd-borda);
+  color: var(--nfd-grafite);
+  font-size: 0.85rem;
+}
+
+.nfd-cartao-bloco-icone[data-icone="users"],
+.nfd-cartao-serie-icone[data-icone="users"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16%2021v-2a4%204%200%200%200-4-4H6a4%204%200%200%200-4%204v2M9%2011a4%204%200%201%200%200-8%204%204%200%200%200%200%208M22%2021v-2a4%204%200%200%200-3-3.87M16%203.13a4%204%200%200%201%200%207.75'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="graduation-cap"],
+.nfd-cartao-serie-icone[data-icone="graduation-cap"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2%209l10-5%2010%205-10%205-10-5zM6%2011v6c4%204%208%204%2012%200v-6M22%209v7'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="heart-pulse"],
+.nfd-cartao-serie-icone[data-icone="heart-pulse"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.8%204.6a5.5%205.5%200%200%200-7.8%200L12%205.7l-1.1-1.1a5.5%205.5%200%200%200-7.8%207.8L12%2021l8.8-8.6a5.5%205.5%200%200%200%200-7.8zM3%2012h5l2-4%204%208%202-4h5'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="shield"],
+.nfd-cartao-serie-icone[data-icone="shield"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12%2022s8-4%208-11V5l-8-3-8%203v6c0%207%208%2011%208%2011z'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="chart-no-axes-combined"],
+.nfd-cartao-serie-icone[data-icone="chart-no-axes-combined"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%2020h18M5%2016v-4M10%2016V9M15%2016v-5M20%2016V4M3%208l6-5%206%203%206-4'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="briefcase"],
+.nfd-cartao-serie-icone[data-icone="briefcase"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%207h18v14H3zM8%207V3h8v4M3%2012h18M10%2012v3h4v-3'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="scale"],
+.nfd-cartao-serie-icone[data-icone="scale"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12%203v18M5%2021h14M3%207h18M6%207l-4%208h8L6%207zM18%207l-4%208h8l-4-8z'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="landmark"],
+.nfd-cartao-serie-icone[data-icone="landmark"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%209l9-6%209%206H3zM5%2011v7M10%2011v7M14%2011v7M19%2011v7M3%2021h18'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="vote"],
+.nfd-cartao-serie-icone[data-icone="vote"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%2013h18v8H3zM7%2013l-2-4%2010-6%205%208-4%202M9%2017h6'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="map"],
+.nfd-cartao-serie-icone[data-icone="map"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%206l6-3%206%203%206-3v15l-6%203-6-3-6%203V6zM9%203v15M15%206v15'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-bloco-icone[data-icone="layers"],
+.nfd-cartao-serie-icone[data-icone="layers"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12%202L2%207l10%205%2010-5-10-5zM2%2012l10%205%2010-5M2%2017l10%205%2010-5'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 1024px) {
+
+  .nfd-grade-blocos,
+  .nfd-grade-series,
+  .nfd-detalhamento-catalogo .nfd-grade-boletins {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .nfd-grade-blocos,
+  .nfd-grade-series,
+  .nfd-detalhamento-catalogo .nfd-grade-boletins {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .nfd-detalhamento-bloco {
+    padding: 18px;
+  }
+
+  .nfd-cartao-bloco,
+  .nfd-cartao-serie,
+  .nfd-detalhamento-catalogo .nfd-cartao-boletim {
+    padding: 18px;
+  }
+
+}
+
+/* FIM - INTEGRACAO DOS BLOCOS TEMATICOS */
+
+/* INTEGRACAO AUTOMATICA - DADOS E DOWNLOADS */
+
+.nfd-grade-materiais {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+  align-items: stretch;
+}
+
+.nfd-cartao-material {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  background: var(--nfd-branco);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-cartao-material-cabecalho {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.nfd-cartao-material-icone {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  border-radius: 8px;
+  background-color: var(--nfd-fundo);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 24px 24px;
+}
+
+.nfd-cartao-material-tipo {
+  flex: 1 1 90px;
+  min-width: 0;
+  color: var(--nfd-verde);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.nfd-cartao-material-formato {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 4px 8px;
+  background: var(--nfd-fundo);
+  border: 1px solid var(--nfd-borda);
+  border-radius: 5px;
+  color: var(--nfd-azul);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.nfd-cartao-material .nfd-cartao-material-titulo {
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+  color: var(--nfd-azul);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.nfd-cartao-material-descricao {
+  margin: 0 0 20px;
+  color: var(--nfd-grafite);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.nfd-cartao-material-metadados {
+  display: grid;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 2px solid var(--nfd-verde);
+}
+
+.nfd-cartao-material-metadado {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.nfd-cartao-material .nfd-material-rotulo {
+  color: var(--nfd-azul);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.nfd-cartao-material .nfd-material-valor {
+  color: var(--nfd-grafite);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Icones locais por formato */
+
+.nfd-cartao-material-icone[data-icone="file-text"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M8 13h8M8 17h8'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-material-icone[data-icone="database"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%205a9%203%200%201%200%2018%200%20a9%203%200%201%200-18%200%20M3%205v14a9%203%200%200%200%2018%200V5%20M3%2012a9%203%200%200%200%2018%200'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-material-icone[data-icone="table"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%203h18v18H3zM3%209h18M3%2015h18M9%203v18M15%203v18'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-material-icone[data-icone="code"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8%206l-6%206%206%206M16%206l6%206-6%206M14%204l-4%2016'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-material-icone[data-icone="map"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%206l6-3%206%203%206-3v15l-6%203-6-3-6%203V6zM9%203v15M15%206v15'/%3E%3C/svg%3E");
+}
+
+.nfd-cartao-material-icone[data-icone="archive"] {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23087E8B' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3%203h18v5H3zM5%208v13h14V8M10%2012h4'/%3E%3C/svg%3E");
+}
+
+/* Responsividade */
+
+@media (max-width: 1024px) {
+
+  .nfd-grade-materiais {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .nfd-grade-materiais {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .nfd-cartao-material {
+    padding: 18px;
+  }
+
+}
+
+/* FIM - INTEGRACAO DE DADOS E DOWNLOADS */
+
+
+/* ==================================================
+   RECURSOS INTERATIVOS - FILTROS
+   ================================================== */
+
+.nfd-catalogo-interativo {
+  min-width: 0;
+  margin: 24px 0;
+}
+
+.nfd-catalogo-interativo [hidden] {
+  display: none !important;
+}
+
+.nfd-controles-catalogo {
+  padding: 24px;
+  margin-bottom: 24px;
+  background: var(--nfd-fundo, #F3F6F9);
+  border: 1px solid var(--nfd-borda, #DCE3EB);
+  border-radius: 10px;
+}
+
+.nfd-campos-filtros {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit, minmax(min(100%, 190px), 1fr)
+  );
+  gap: 16px;
+  align-items: end;
+}
+
+.nfd-campo-filtro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  color: var(--nfd-azul, #142D4E);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.nfd-campo-filtro input,
+.nfd-campo-filtro select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #B7C4D1;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: var(--nfd-grafite, #263445);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.nfd-campo-filtro input:focus,
+.nfd-campo-filtro select:focus,
+.nfd-acoes-filtros button:focus-visible {
+  outline: 2px solid var(--nfd-verde, #087E8B);
+  outline-offset: 2px;
+}
+
+.nfd-acoes-filtros {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #DCE3EB;
+}
+
+.nfd-acoes-filtros [data-nfd-contador] {
+  color: var(--nfd-grafite, #263445);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.nfd-acoes-filtros button {
+  min-height: 44px;
+  padding: 9px 18px;
+  background: #FFFFFF;
+  color: var(--nfd-azul, #142D4E);
+  border: 1px solid var(--nfd-azul, #142D4E);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nfd-acoes-filtros button:hover {
+  background: var(--nfd-azul, #142D4E);
+  color: #FFFFFF;
+}
+
+.nfd-sem-resultados {
+  padding: 24px;
+  margin: 20px 0;
+  text-align: center;
+  color: var(--nfd-grafite, #263445);
+  background: var(--nfd-fundo, #F3F6F9);
+  border: 1px solid #DCE3EB;
+  border-radius: 8px;
+}
+
+.nfd-tabela-interativa {
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.nfd-titulo-tabela-interativa {
+  color: var(--nfd-azul, #142D4E);
+  font-weight: 600;
+  text-align: left;
+  padding: 12px 0;
+  caption-side: top;
+}
+
+.html-widget {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+
+  .nfd-controles-catalogo {
+    padding: 18px;
+  }
+
+  .nfd-campos-filtros {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .nfd-acoes-filtros {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .nfd-acoes-filtros button {
+    width: 100%;
+  }
+
+}
+
+/* FIM - RECURSOS INTERATIVOS - FILTROS */
+
+
+/* AJUSTES FINAIS - RECURSOS INTERATIVOS */
+
+.nfd-grade-indicadores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.nfd-cartao-indicador {
+  min-width: 0;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid #DCE3EB;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.nfd-cartao-indicador h3 {
+  margin: 0 0 16px;
+  color: #142D4E;
+  font-size: 1.15rem;
+}
+
+.nfd-cartao-indicador p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.nfd-indicador-bloco {
+  color: #087E8B;
+  font-weight: 600;
+}
+
+.nfd-grade-materiais .nfd-cartao-material > h3 {
+  margin-top: 0;
+}
+
+.nfd-grade-materiais .nfd-cartao-material > p {
+  margin: 8px 0;
+}
+
+.datatables.html-widget,
+.dataTables_wrapper {
+  font-family: 'Source Sans 3', Arial, sans-serif;
+  color: #263445;
+  font-size: 0.95rem;
+  max-width: 100%;
+}
+
+table.nfd-tabela-interativa thead th {
+  background: #142D4E;
+  color: #FFFFFF;
+  padding: 12px 10px;
+  font-weight: 600;
+}
+
+table.nfd-tabela-interativa tbody td {
+  padding: 10px;
+  border-bottom: 1px solid #DCE3EB;
+}
+
+.dataTables_wrapper .dt-button {
+  background: #142D4E !important;
+  color: #FFFFFF !important;
+  border: 1px solid #142D4E !important;
+  border-radius: 6px !important;
+  padding: 9px 14px !important;
+  font-family: inherit;
+  font-weight: 600;
+  margin: 4px 8px 8px 0;
+}
+
+.dataTables_wrapper .dt-button:hover {
+  background: #087E8B !important;
+  border-color: #087E8B !important;
+}
+
+.dataTables_wrapper input,
+.dataTables_wrapper select {
+  font-family: inherit;
+  border: 1px solid #B7C4D1;
+  border-radius: 6px;
+  padding: 7px 10px;
+  background: #FFFFFF;
+}
+
+.dataTables_wrapper .dataTables_info,
+.dataTables_wrapper .dataTables_paginate {
+  padding-top: 14px;
+}
+
+@media (max-width: 1024px) {
+  .nfd-grade-indicadores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .nfd-grade-indicadores {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .nfd-cartao-indicador {
+    padding: 18px;
+  }
+
+  .dataTables_wrapper .dt-buttons,
+  .dataTables_wrapper .dataTables_filter,
+  .dataTables_wrapper .dataTables_length {
+    float: none;
+    text-align: left;
+    margin-bottom: 12px;
+  }
+}
+
+/* FIM - AJUSTES FINAIS INTERATIVOS */
