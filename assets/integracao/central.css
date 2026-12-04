@@ -45,4 +45,3 @@
 @media(max-width:650px){.nfd-central .nfd-chart-box{padding:1rem .5rem}.nfd-central .nfd-chart-stats{gap:.5rem}.nfd-central .nfd-chart-stats strong{font-size:1.15rem}.nfd-central .nfd-chart-stats span{font-size:.85rem}}
 
 .nfd-central .nfd-lista-municipios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.nfd-lista-municipios label{font-weight:400}.nfd-lista-municipios input{display:inline;width:auto;margin:0 .4rem 0 0}.nfd-central [hidden]{display:none!important}@media(max-width:650px){.nfd-central .nfd-lista-municipios{grid-template-columns:1fr}}
-

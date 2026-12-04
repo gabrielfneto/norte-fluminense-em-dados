@@ -1,39 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/series/b01-s01.html</loc>
+    <lastmod>2026-12-04T17:48:27.013Z</lastmod>
+  </url>
+  <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/boletins/b01-s01-bt002/boletim.html</loc>
-    <lastmod>2026-12-04T00:33:52.380Z</lastmod>
+    <lastmod>2026-12-04T17:48:26.962Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/boletins/b01-s01-bt001/boletim.html</loc>
-    <lastmod>2026-12-04T00:33:52.374Z</lastmod>
+    <lastmod>2026-12-04T17:48:26.818Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/indicadores.html</loc>
-    <lastmod>2026-12-04T00:33:52.719Z</lastmod>
+    <lastmod>2026-12-04T17:48:27.006Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/blocos_tematicos.html</loc>
-    <lastmod>2026-12-04T00:33:52.371Z</lastmod>
+    <lastmod>2026-12-04T17:48:26.806Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/index.html</loc>
-    <lastmod>2026-12-04T00:33:52.383Z</lastmod>
+    <lastmod>2026-12-04T17:48:27.005Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/sobre.html</loc>
-    <lastmod>2026-12-04T00:33:52.395Z</lastmod>
+    <lastmod>2026-12-04T17:48:27.015Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/metodologia.html</loc>
-    <lastmod>2026-12-04T00:33:52.393Z</lastmod>
+    <lastmod>2026-12-04T17:48:27.010Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/dados_downloads.html</loc>
-    <lastmod>2026-12-04T00:33:52.381Z</lastmod>
+    <lastmod>2026-12-04T17:48:27.002Z</lastmod>
   </url>
   <url>
     <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/boletins/b01-s01-bt001/formulas.html</loc>
-    <lastmod>2026-12-04T00:33:52.377Z</lastmod>
+    <lastmod>2026-12-04T17:48:26.867Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gabrielfneto.github.io/norte-fluminense-em-dados/blocos/b01.html</loc>
+    <lastmod>2026-12-04T17:48:26.804Z</lastmod>
   </url>
 </urlset>

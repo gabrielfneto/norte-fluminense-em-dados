@@ -1,0 +1,1 @@
+(()=>{const frames=[...document.querySelectorAll('iframe.grafico')];window.addEventListener('message',e=>{if(!e.data||e.data.type!=='nfd-figure-size')return;const frame=frames.find(f=>f.contentWindow===e.source);if(frame&&Number.isFinite(e.data.height)&&e.data.height>100&&e.data.height<5000)frame.style.height=Math.ceil(e.data.height)+'px';});})();
