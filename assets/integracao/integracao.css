@@ -1,0 +1,20 @@
+
+.nfd-previa-aviso{padding:10px 24px;background:#eaf3f5;border-bottom:1px solid #dce3eb;color:#142d4e;text-align:center;font-size:.95rem}
+.nfd-previa-aviso strong{color:#087e8b}.nfd-previa-cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:28px 0}
+.nfd-previa-cartao{border:1px solid #dce3eb;border-top:4px solid #087e8b;border-radius:8px;padding:24px;background:#fff}
+.nfd-previa-cartao h3{margin-top:0}.nfd-previa-cartao p{margin:.65rem 0}.nfd-previa-cartao a{font-weight:700}
+.nfd-pendente{color:#526984}.nfd-downloads-grupo{margin:30px 0;border:1px solid #dce3eb;border-radius:8px;padding:24px}
+.nfd-downloads-grupo h2{margin-top:0}.nfd-downloads-grupo li{padding:.3rem 0}
+.nav-footer{background:#dae3ea!important;color:#142d4e!important;padding:0!important}.nav-footer-center{width:100%;max-width:none}
+.nfd-rodape-institucional{max-width:1200px;margin:auto;display:grid;grid-template-columns:190px minmax(300px,1.4fr) minmax(240px,1fr);gap:52px;padding:48px 28px 30px;text-align:left;font-size:17px;line-height:1.65}
+.nfd-rodape-marca{display:block;align-self:start}.nfd-rodape-marca img{width:160px;height:auto;max-width:100%}
+.nfd-rodape-institucional h3{font:700 1.1rem/1.4 Inter,Arial,sans-serif;color:#486692;margin:0 0 12px}.nfd-rodape-institucional address{font-style:normal;margin:0;color:#142d4e}
+.nfd-enderecos section+section{margin-top:25px}.nfd-rodape-institucional a{color:#294e7b!important}.nfd-rodape-institucional p{margin:0 0 12px}
+.nfd-rodape-base{padding:16px 24px 24px;text-align:center;border-top:1px solid #c5d3e0;font-size:.9rem;color:#3c526c}
+.nfd-bt001{min-width:0}.nfd-bt001 table{width:100%;border-collapse:collapse;margin:18px 0}.nfd-bt001 td,.nfd-bt001 th{padding:12px;border-bottom:1px solid #dce3eb;text-align:center;font-variant-numeric:tabular-nums}
+.nfd-bt001 td:first-child,.nfd-bt001 th:first-child{text-align:left;width:40%}.nfd-bt001 thead{background:#eaf3f5;color:#142d4e}.nfd-bt001 .titulo-tabela{font-weight:700;margin-top:24px}
+.nfd-bt001 .grafico{display:block;width:100%;border:0;margin:24px 0}.nfd-bt001 .sintese-piramides{display:block;width:100%;height:auto;margin:24px 0}
+.nfd-bt001 .fonte{color:#526984;font-size:.9rem;line-height:1.6}.nfd-bt001 .downloads{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.nfd-bt001 .downloads a{padding:10px 14px;border:1px solid #087e8b;border-radius:5px;text-decoration:none}
+@media(max-width:850px){.nfd-rodape-institucional{grid-template-columns:150px 1fr;gap:28px}.nfd-rodape-lesce{grid-column:2}.nfd-previa-cartoes{grid-template-columns:1fr}}
+@media(max-width:550px){.nfd-rodape-institucional{grid-template-columns:1fr;gap:28px;padding:32px 22px}.nfd-rodape-lesce{grid-column:auto}.nfd-rodape-marca img{width:125px}.nfd-bt001 td,.nfd-bt001 th{padding:8px 4px;font-size:.85rem}}
+

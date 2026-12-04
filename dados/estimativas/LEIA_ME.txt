@@ -1,0 +1,13 @@
+NORTE FLUMINENSE EM DADOS — ESTIMATIVAS DEMOGRAFICAS
+Fonte: https://demas-dados-abertos.s3.amazonaws.com/csv/ripsa014dm.csv.zip
+Consulta: 03/12/2026
+Cobertura efetivamente verificada: 2012–2024; 13 anos, 1092 registros originais do município; 13 indicadores derivados e 169 observações.
+Código de origem: 330100 (seis dígitos); conferido pelo nome e UF e associado ao código IBGE completo 3301009.
+A competência co_anomes termina em 12 no armazenamento. A data de referência da população é 1º de julho, conforme a definição do indicador; competência não é interpretada como uma nova contagem em dezembro.
+As categorias de idade e sexo são marginais: não há cruzamento sexo × idade neste arquivo. Não foi calculada a razão de sexo de pessoas idosas.
+Estimativas e contagens censitárias não foram concatenadas. O Censo 2022 original tem 483540 pessoas; esta série estimada registra 514930 para 2022. São produtos diferentes, sem substituição dos valores censitários.
+Não há intervalos de incerteza fornecidos nesta extração. Nenhum foi inventado.
+Situação: em revisão, divulgação não autorizada.
+Metodologia: https://sistemas.saude.rj.gov.br/tabnetbd/populacao/Nota_Tecnica_2025.pdf
+SHA256 do ZIP nacional consultado: 0c955b65bbd90e17936eaf6fe06b414e6f85ef8f4b1207ea25e4236ff86fb5f9
+

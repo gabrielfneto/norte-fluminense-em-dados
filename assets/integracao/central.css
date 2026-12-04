@@ -1,0 +1,48 @@
+
+.nfd-central {color:var(--nfd-grafite);}
+.nfd-central h1,.nfd-central h2,.nfd-central h3{color:var(--nfd-azul);}
+.nfd-central .notice{border-left:4px solid var(--nfd-verde);background:#eaf3f5;padding:1rem 1.25rem;margin:1.5rem 0;}
+.nfd-central .intro{max-width:58rem;}
+.nfd-central .subtle{color:#526984;font-size:.95rem;}
+.nfd-central .panel{background:transparent;border:0;border-radius:0;padding:0;margin:2rem 0;}
+.nfd-central .panel + .panel{border-top:1px solid var(--nfd-borda);padding-top:1rem;}
+.nfd-central .filters{display:grid;grid-template-columns:1fr 2fr;gap:1.25rem;background:var(--nfd-fundo);padding:1.25rem;border:1px solid var(--nfd-borda);border-radius:.35rem;}
+.nfd-central label{display:block;font-weight:600;}
+.nfd-central input,.nfd-central select{display:block;width:100%;font:inherit;color:var(--nfd-grafite);background:white;border:1px solid #91a0b1;border-radius:.25rem;padding:.65rem .8rem;margin-top:.4rem;}
+.nfd-central select{padding-right:2rem;}
+.nfd-central button{font:inherit;background:var(--nfd-verde);color:white;border:1px solid var(--nfd-verde);border-radius:.25rem;padding:.65rem 1rem;cursor:pointer;}
+.nfd-central button:hover{background:var(--nfd-azul);border-color:var(--nfd-azul);}
+.nfd-central .chart{display:block;width:100%;height:auto;}
+.nfd-central .tablewrap{overflow:auto;}
+.nfd-central table{border-collapse:collapse;width:100%;min-width:480px;table-layout:fixed;margin:1rem 0;}
+.nfd-central th,.nfd-central td{text-align:center;padding:.8rem;border-bottom:1px solid var(--nfd-borda);font-variant-numeric:tabular-nums;}
+.nfd-central th:first-child{text-align:left;width:40%;}
+.nfd-central thead th{background:var(--nfd-azul);color:white;}
+.nfd-central caption{caption-side:top;text-align:left;color:var(--nfd-azul);font-weight:600;padding:.75rem 0;}
+.nfd-central details{padding:.9rem 0;border-top:1px solid var(--nfd-borda);}
+.nfd-central summary{font-weight:600;cursor:pointer;}
+.nfd-central dl{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;margin:1rem 0;}
+.nfd-central dt,.nfd-central dd{padding:.65rem .8rem;margin:0;border-bottom:1px solid var(--nfd-borda);overflow-wrap:anywhere;}
+.nfd-central dt{font-weight:600;background:var(--nfd-fundo);}
+.nfd-central :focus-visible{outline:3px solid var(--nfd-verde);outline-offset:3px;}
+@media(max-width:650px){.nfd-central .filters{grid-template-columns:1fr}.nfd-central dl{display:block}.nfd-central dd{margin-bottom:.75rem}}
+
+.nfd-central .nfd-chart-box{border:1px solid var(--nfd-borda);border-radius:8px;background:white;padding:1.25rem 1.25rem .75rem;margin:1.25rem 0}
+.nfd-central .nfd-chart-toolbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.nfd-central .nfd-chart-key{display:inline-flex;align-items:center;gap:.65rem;font-size:.95rem;font-weight:600;color:var(--nfd-azul)}
+.nfd-central .nfd-chart-key:before{content:"";width:30px;border-top:3px solid var(--nfd-verde)}
+.nfd-central .nfd-chart-key.is-estimate:before{border-top-style:dashed}
+.nfd-central .nfd-chart-scale{background:white;color:var(--nfd-verde);padding:.4rem .7rem;font-size:.9rem;border:1px solid var(--nfd-borda)}
+.nfd-central .nfd-chart-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:1.5rem 0 .25rem;padding-bottom:1.1rem;border-bottom:1px solid var(--nfd-borda)}
+.nfd-central .nfd-chart-stats span{display:block;color:#526984;font-size:.9rem}
+.nfd-central .nfd-chart-stats strong{display:block;color:var(--nfd-azul);font-size:1.65rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.nfd-central .nfd-chart-stats div:last-child strong{color:var(--nfd-verde)}
+.nfd-central .nfd-chart-tooltip{opacity:0;pointer-events:none}
+.nfd-central .nfd-chart-point:hover .nfd-chart-tooltip,.nfd-central .nfd-chart-point:focus .nfd-chart-tooltip{opacity:1}
+.nfd-central .nfd-chart-point:hover .nfd-chart-dot,.nfd-central .nfd-chart-point:focus .nfd-chart-dot{r:7;stroke:#142d4e}
+.nfd-central .nfd-chart-point:focus{outline:none}
+.nfd-central .nfd-chart-help{font-size:.9rem;color:#526984;margin:.4rem 0}
+@media(max-width:650px){.nfd-central .nfd-chart-box{padding:1rem .5rem}.nfd-central .nfd-chart-stats{gap:.5rem}.nfd-central .nfd-chart-stats strong{font-size:1.15rem}.nfd-central .nfd-chart-stats span{font-size:.85rem}}
+
+.nfd-central .nfd-lista-municipios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.nfd-lista-municipios label{font-weight:400}.nfd-lista-municipios input{display:inline;width:auto;margin:0 .4rem 0 0}.nfd-central [hidden]{display:none!important}@media(max-width:650px){.nfd-central .nfd-lista-municipios{grid-template-columns:1fr}}
+

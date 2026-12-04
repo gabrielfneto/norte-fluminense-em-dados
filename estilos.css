@@ -3044,3 +3044,15 @@ table.nfd-tabela-interativa tbody td {
 }
 
 /* FIM - AJUSTES FINAIS INTERATIVOS */
+
+/* MELHORIAS NFD 2026-12: inicio e autoria; identidade original preservada. */
+@font-face{font-family:"Source Sans 3";src:url("assets/fontes_nfd/Source400.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("assets/fontes_nfd/Source700.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Inter 18pt";src:url("assets/fontes_nfd/Inter700.ttf") format("truetype");font-weight:700;font-display:swap}
+.nfd-apresentacao{margin-bottom:16px}.nfd-apresentacao-texto h1{font-size:clamp(1.85rem,3.3vw,2.7rem);line-height:1.17}.nfd-apresentacao-texto p{max-width:62ch}
+.nfd-acoes-iniciais{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.nfd-acoes-iniciais a{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:1px solid var(--nfd-verde);border-radius:6px;text-decoration:none;font-weight:700;font-size:1rem}.nfd-acoes-iniciais .nfd-acao-principal{background:var(--nfd-verde);color:#fff}.nfd-acoes-iniciais a:hover{background:var(--nfd-azul);color:#fff;border-color:var(--nfd-azul)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--nfd-verde);outline-offset:4px}
+.nfd-autoria-inicio{padding:0 12px 18px;color:var(--nfd-grafite);font-size:.95rem;max-width:90ch}.nfd-autoria-inicio p{margin:0}.nfd-autoria-inicio a{font-weight:600}
+.nfd-responsavel{max-width:820px}.nfd-responsavel p:nth-child(2){font-size:clamp(1.3rem,2.6vw,1.7rem);line-height:1.25}.nfd-conteudos-lista{align-items:stretch}.nfd-conteudo a:focus-visible{outline-offset:6px}
+@media(max-width:600px){.nfd-acoes-iniciais{flex-direction:column;align-items:stretch}.nfd-autoria-inicio{padding:8px 0 18px}.nfd-apresentacao{padding:24px 20px;gap:20px}.nfd-responsavel{padding:22px 18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
