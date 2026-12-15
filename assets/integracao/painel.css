@@ -1,0 +1,29 @@
+.nfd-central .nfd-report-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}.nfd-central .nfd-report-actions p{flex-basis:100%;margin:.5rem 0;font-size:.9rem;color:#526984}.nfd-central .nfd-report-actions button{font-size:.95rem}.nfd-central .nfd-reference-control{border:1px solid #dce3eb;padding:1rem;margin:1rem 0;border-radius:6px;grid-column:1/-1}.nfd-central .nfd-reference-control legend{font-size:1rem;font-weight:600}.nfd-central .nfd-reference-control label{font-weight:400}.nfd-central .nfd-reference-control input{display:inline-block;width:auto;margin:0 .5rem 0 0}.nfd-central .nfd-result-table th:first-child{width:34%}.nfd-central .nfd-result-table th:nth-child(2){width:12%}.nfd-central .nfd-result-table th:nth-child(3){width:18%}.nfd-central .nfd-result-table th:nth-child(4){width:36%}.nfd-central .nfd-trajectory-chart{font-family:Arial,sans-serif;min-width:700px}.nfd-central #chart .nfd-chart-box{overflow-x:auto}.nfd-central #query-attribution p{overflow-wrap:anywhere}.nfd-central button:disabled{opacity:.6;cursor:not-allowed}#nfd-print-report{display:none}
+@media(max-width:650px){.nfd-central .nfd-report-actions{display:block}.nfd-central .nfd-report-actions button{display:block;width:100%;margin:.5rem 0}.nfd-central .nfd-reference-control{padding:.8rem}.nfd-central #regional-reference-result{overflow-x:auto}}
+@page{size:A4;margin:13mm 12mm 14mm}
+@media print{
+body.nfd-report-printing{display:block!important;background:white!important;color:#142D4E!important;margin:0!important;padding:0!important}
+body.nfd-report-printing>*{display:none!important}
+body.nfd-report-printing>#nfd-print-report{display:block!important;position:static!important;float:none!important;grid-area:auto!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;font-family:Arial,sans-serif;font-size:9.5pt;line-height:1.4;color:#263445}
+#nfd-print-report *{box-sizing:border-box}
+#nfd-print-report .nfd-report-header{display:flex!important;justify-content:space-between;align-items:center;gap:12mm;border-bottom:1pt solid #087e8b;padding:0 0 4mm;margin-bottom:5mm;font-size:8pt;break-inside:avoid}
+#nfd-print-report .nfd-report-header img{width:65mm;max-height:25mm;object-fit:contain;background:#142d4e;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:3mm;border-radius:2mm}
+#nfd-print-report .nfd-report-header>div{text-align:right}
+#nfd-print-report h1{font-size:17pt;line-height:1.2;color:#142D4E;margin:4mm 0}
+#nfd-print-report h2{font-size:11pt;color:#142D4E;margin:5mm 0 2mm;break-after:avoid}
+#nfd-print-report h3{font-size:10pt;margin:3mm 0 2mm;break-after:avoid}
+#nfd-print-report p{margin:2mm 0 3mm;orphans:3;widows:3}
+#nfd-print-report .nfd-report-figure{margin:4mm 0;break-inside:avoid;page-break-inside:avoid}
+#nfd-print-report svg{display:block;width:100%!important;height:auto!important;max-height:100mm}
+#nfd-print-report figcaption{font-size:7.5pt;margin:2mm 0;color:#526984}
+#nfd-print-report table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8pt;margin:4mm 0}
+#nfd-print-report caption{text-align:left;font-weight:bold;color:#142D4E;caption-side:top;margin-bottom:2mm}
+#nfd-print-report thead{display:table-header-group}
+#nfd-print-report tr{break-inside:avoid;page-break-inside:avoid}
+#nfd-print-report th,#nfd-print-report td{padding:2mm;border-bottom:.5pt solid #dce3eb;vertical-align:top;overflow-wrap:anywhere;text-align:center}
+#nfd-print-report thead th{background:#142D4E!important;color:white!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#nfd-print-report th:first-child{width:30%;text-align:left}#nfd-print-report th:nth-child(2){width:12%}#nfd-print-report th:nth-child(3){width:17%}#nfd-print-report th:nth-child(4){width:41%}
+#nfd-print-report .nfd-report-citation{border-top:1pt solid #087e8b;padding-top:3mm;font-size:8pt;overflow-wrap:anywhere}
+#nfd-print-report .nfd-report-footer{background:white!important;color:#526984!important;border-top:.5pt solid #dce3eb;padding:3mm 0;margin-top:5mm;font-size:7pt;overflow-wrap:anywhere;position:static!important;display:block!important}
+#nfd-print-report .notice{border-left:2pt solid #087e8b;padding-left:3mm}
+}
